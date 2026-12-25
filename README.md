@@ -10,6 +10,8 @@ a curated collection of self-contained agent skills, separate from my personal a
 
 share useful skills with clear requirements and traceable sources.
 
+## included skills
+
 - [whatsapp-format](skills/whatsapp-format/SKILL.md): prepare whatsapp messages and convert common markdown formatting while preserving the requested language. includes a python 3 converter with no third-party dependencies.
 
 ## constraints
