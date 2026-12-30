@@ -14,6 +14,10 @@ share useful skills with clear requirements and traceable sources.
 
 - [whatsapp-format](skills/whatsapp-format/SKILL.md): prepare whatsapp messages and convert common markdown formatting while preserving the requested language. includes a python 3 converter with no third-party dependencies.
 
+## recommended third-party skills
+
+- [unslop-ui](https://github.com/una/unslop-ui) by Una Kravets checks interfaces for common ai-generated patterns. this collection includes a [copy of the original skill](skills/unslop-ui/SKILL.md), its [license](skills/unslop-ui/LICENSE), and [source record](skills/unslop-ui/SOURCE.md).
+
 ## constraints
 
 skills live directly under `skills/<name>/`. copy the complete folder you want into your agent's supported skills directory. discovery and invocation depend on the agent. installation does not configure integrations or authorize sending messages.

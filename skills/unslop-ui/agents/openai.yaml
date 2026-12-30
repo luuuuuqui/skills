@@ -1,0 +1,4 @@
+interface:
+  display_name: "unslop ui"
+  short_description: "find and fix common ai-generated ui patterns"
+  default_prompt: "use $unslop-ui to review this interface and identify unnecessary decoration, inconsistent spacing and usability issues."
