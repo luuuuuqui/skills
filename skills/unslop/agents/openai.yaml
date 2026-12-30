@@ -1,0 +1,7 @@
+interface:
+  display_name: "unslop"
+  short_description: "edit prose to remove common ai writing patterns"
+  default_prompt: "use $unslop to revise this text while preserving its meaning, technical evidence and limitations."
+
+policy:
+  allow_implicit_invocation: false

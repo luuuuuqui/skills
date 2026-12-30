@@ -17,6 +17,7 @@ share useful skills with clear requirements and traceable sources.
 ## recommended third-party skills
 
 - [unslop-ui](https://github.com/una/unslop-ui) by Una Kravets checks interfaces for common ai-generated patterns. this collection includes a [copy of the original skill](skills/unslop-ui/SKILL.md), its [license](skills/unslop-ui/LICENSE), and [source record](skills/unslop-ui/SOURCE.md).
+- [unslop](https://github.com/cursor/plugins/blob/2f87c854fe3e2fcda44ca86b46ede35aad3c46b7/pstack/skills/unslop/SKILL.md) from Cursor's pstack plugin removes common ai writing patterns. this collection includes a [pinned copy](skills/unslop/SKILL.md), its [license](skills/unslop/LICENSE), and [source record](skills/unslop/SOURCE.md).
 
 ## constraints
 
