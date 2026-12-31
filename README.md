@@ -13,6 +13,7 @@ share useful skills with clear requirements and traceable sources.
 ## included skills
 
 - [whatsapp-format](skills/whatsapp-format/SKILL.md): prepare whatsapp messages and convert common markdown formatting while preserving the requested language. includes a python 3 converter with no third-party dependencies.
+- [unslop-pt-br](skills/unslop-pt-br/SKILL.md): a brazilian portuguese adaptation. see its [source record](skills/unslop-pt-br/SOURCE.md) and [license](skills/unslop-pt-br/LICENSE) for provenance and attribution.
 
 ## recommended third-party skills
 

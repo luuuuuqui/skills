@@ -1,0 +1,4 @@
+interface:
+  display_name: "unslop pt-br"
+  short_description: "revise brazilian portuguese while preserving meaning"
+  default_prompt: "use $unslop-pt-br to revise this portuguese text while preserving its voice, facts, technical evidence and uncertainty."
