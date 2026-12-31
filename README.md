@@ -17,6 +17,7 @@ share useful skills with clear requirements and traceable sources.
 
 ## recommended third-party skills
 
+- [frontend-design](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design) from Anthropic helps plan and build interfaces around a distinct visual direction. this collection includes a [copy of the original skill](skills/frontend-design/SKILL.md), its [Apache-2.0 license](skills/frontend-design/LICENSE.txt), and [source record](skills/frontend-design/SOURCE.md).
 - [unslop-ui](https://github.com/una/unslop-ui) by Una Kravets checks interfaces for common ai-generated patterns. this collection includes a [copy of the original skill](skills/unslop-ui/SKILL.md), its [license](skills/unslop-ui/LICENSE), and [source record](skills/unslop-ui/SOURCE.md).
 - [unslop](https://github.com/cursor/plugins/blob/2f87c854fe3e2fcda44ca86b46ede35aad3c46b7/pstack/skills/unslop/SKILL.md) from Cursor's pstack plugin removes common ai writing patterns. this collection includes a [pinned copy](skills/unslop/SKILL.md), its [license](skills/unslop/LICENSE), and [source record](skills/unslop/SOURCE.md).
 
